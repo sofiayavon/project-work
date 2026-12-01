@@ -5,7 +5,125 @@
   <meta name=«viewport» content=«width=device-width, initial-scale=1.0»>
   <title>Portfolio</title>
   <link href=«https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap» rel=«stylesheet»>
-  <link rel=«stylesheet» href=«style.css»>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: ‘Playfair Display’, Georgia, serif;
+      background-color: #f6fffb;
+      color: #2d4a3e;
+    }
+
+    .top-bar {
+      background-color: #d1fae5;
+      padding: 14px 0;
+      text-align: center;
+      border-bottom: 2px solid #a7e8cf;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .top-bar h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: normal;
+      letter-spacing: 4px;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 18px 0;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: #2d4a3e;
+      font-size: 18px;
+      padding: 6px 18px;
+      border-radius: 20px;
+      background-color: white;
+      border: 2px solid #a7e8cf;
+    }
+
+    .menu a:hover {
+      background-color: #d1fae5;
+    }
+
+    .name-bar {
+      background-color: #d1fae5;
+      padding: 14px 0;
+      text-align: center;
+    }
+
+    .name-bar h2 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: normal;
+      letter-spacing: 3px;
+    }
+
+    .content {
+      flex: 1;
+      padding: 30px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .columns {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .block {
+      background-color: white;
+      border: 2px solid #a7e8cf;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+      box-sizing: border-box;
+    }
+
+    .block h3 {
+      margin-top: 0;
+      letter-spacing: 2px;
+      font-weight: normal;
+    }
+
+    .block-left {
+      flex: 1;
+      min-height: 300px;
+    }
+
+    .block-right {
+      flex: 2;
+      min-height: 300px;
+    }
+
+    .block-bottom {
+      margin-top: 20px;
+      min-height: 120px;
+    }
+
+    .footer {
+      background-color: #d1fae5;
+      padding: 12px 0;
+      text-align: center;
+      border-top: 2px solid #a7e8cf;
+    }
+
+    .footer p {
+      margin: 0;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+  </style>
 </head>
 <body>
 
