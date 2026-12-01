@@ -3,7 +3,8 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  font-family: Georgia, serif;
+  font-family: ‘Playfair Display’, Georgia, serif;
+  background-color: #f6fffb;
 }
 
 main {
@@ -20,10 +21,11 @@ main {
 
 .top-bar h1 {
   margin: 0;
-  font-size: 20px;
+  font-size: 22px;
   font-weight: normal;
-  letter-spacing: 3px;
+  letter-spacing: 4px;
   color: #2d4a3e;
+  animation: appear 1.2s ease;
 }
 
 .footer {
@@ -38,4 +40,14 @@ main {
   font-size: 14px;
   letter-spacing: 1px;
   color: #2d4a3e;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
