@@ -41,6 +41,7 @@ main {
   letter-spacing: 1px;
   color: #2d4a3e;
 }
+
 @keyframes appear {
   from {
     opacity: 0;
