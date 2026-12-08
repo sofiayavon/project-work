@@ -1,170 +1,104 @@
 <!DOCTYPE html>
-<html lang=«en»>
+<html lang="en">
 <head>
-  <meta charset=«UTF-8»>
-  <meta name=«viewport» content=«width=device-width, initial-scale=1.0»>
-  <title>Portfolio</title>
-  <link href=«https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap» rel=«stylesheet»>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sofia Yavon — Portfolio</title>
 
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      font-family: ‘Playfair Display’, Georgia, serif;
-      background-color: #f6fffb;
-      color: #2d4a3e;
-    }
-
-    .top-bar {
-      background-color: #d1fae5;
-      padding: 14px 0;
-      text-align: center;
-      border-bottom: 2px solid #a7e8cf;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-    }
-
-    .top-bar h1 {
-      margin: 0;
-      font-size: 22px;
-      font-weight: normal;
-      letter-spacing: 4px;
-    }
-
-    .menu {
-      display: flex;
-      justify-content: center;
-      gap: 30px;
-      padding: 18px 0;
-    }
-
-    .menu a {
-      text-decoration: none;
-      color: #2d4a3e;
-      font-size: 18px;
-      padding: 6px 18px;
-      border-radius: 20px;
-      background-color: white;
-      border: 2px solid #a7e8cf;
-    }
-
-    .menu a:hover {
-      background-color: #d1fae5;
-    }
-
-    .name-bar {
-      background-color: #d1fae5;
-      padding: 14px 0;
-      text-align: center;
-    }
-
-    .name-bar h2 {
-      margin: 0;
-      font-size: 24px;
-      font-weight: normal;
-      letter-spacing: 3px;
-    }
-
-    .content {
-      flex: 1;
-      padding: 30px 20px;
-      max-width: 1000px;
-      margin: 0 auto;
-      width: 100%;
-      box-sizing: border-box;
-    }
-
-    .columns {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .block {
-      background-color: white;
-      border: 2px solid #a7e8cf;
-      border-radius: 16px;
-      padding: 24px;
-      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
-      box-sizing: border-box;
-    }
-
-    .block h3 {
-      margin-top: 0;
-      letter-spacing: 2px;
-      font-weight: normal;
-    }
-
-    .block-left {
-      flex: 1;
-      min-height: 300px;
-    }
-
-    .block-right {
-      flex: 2;
-      min-height: 300px;
-    }
-
-    .block-bottom {
-      margin-top: 20px;
-      min-height: 120px;
-    }
-
-    .footer {
-      background-color: #d1fae5;
-      padding: 12px 0;
-      text-align: center;
-      border-top: 2px solid #a7e8cf;
-    }
-
-    .footer p {
-      margin: 0;
-      font-size: 14px;
-      letter-spacing: 1px;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class=«top-bar»>
-    <h1>Portfolio</h1>
-  </header>
+  <!-- soft background blobs -->
+  <div class="blob blob--1"></div>
+  <div class="blob blob--2"></div>
 
-  <nav class=«menu»>
-    <a href=«#»>Main</a>
-    <a href=«#»>Projects</a>
-    <a href=«#»>Contact</a>
-  </nav>
+  <div class="page">
 
-  <section class=«name-bar»>
-    <h2>Sofia Yavon</h2>
-  </section>
+    <!-- 1. Top label -->
+    <header class="top">
+      <span class="top__line"></span>
+      <span class="top__label">Portfolio</span>
+      <span class="top__line"></span>
+    </header>
 
-  <main class=«content»>
+    <!-- 2. Navigation: 3 tabs -->
+    <nav class="nav" aria-label="Main navigation">
+      <button class="nav__btn is-active" data-target="main">main</button>
+      <button class="nav__btn" data-target="about">about</button>
+      <button class="nav__btn" data-target="projects">projects</button>
+    </nav>
 
-    <div class=«columns»>
-      <section class=«block block-left»>
-        <h3>About me</h3>
-        <p>Here you can write a few words about yourself.</p>
-      </section>
-
-      <section class=«block block-right»>
-        <h3>My work</h3>
-        <p>Here you can show your projects or photos.</p>
-      </section>
-    </div>
-
-    <section class=«block block-bottom»>
-      <h3>Contact</h3>
-      <p>Here you can add your email or social media.</p>
+    <!-- 3. Quote (change the text here) -->
+    <section class="quote">
+      <span class="quote__mark quote__mark--open">“</span>
+      <blockquote>don’t stop till u get enough</blockquote>
+      <span class="quote__mark quote__mark--close">”</span>
     </section>
 
-  </main>
+    <main class="content">
 
-  <footer class=«footer»>
-    <p>Created by Sofia Yavon</p>
-  </footer>
+      <!-- MAIN tab -->
+      <section class="view is-active" id="main">
+        <div class="grid">
 
+          <!-- Left: vertical photo -->
+          <figure class="frame frame--vertical">
+            <img src="images/photo-vertical.jpg" alt="Vertical photo">
+            <span class="frame__ph">vertical photo</span>
+          </figure>
+
+          <!-- Right top: card -->
+          <article class="card">
+            <p class="card__eyebrow">hello</p>
+            <h2>Sofia Yavon</h2>
+            <p>Hi! I’m Sofia. This is my little corner of the internet.
+               Write a short intro here: who you are, what you love,
+               what you do.</p>
+            <ul class="chips">
+              <li>design</li>
+              <li>photo</li>
+              <li>music</li>
+              <li>ideas</li>
+            </ul>
+          </article>
+
+          <!-- Bottom: horizontal block -->
+          <figure class="frame frame--wide">
+            <img src="images/photo-wide.jpg" alt="Wide photo">
+            <span class="frame__ph">horizontal block</span>
+            <figcaption>my world</figcaption>
+          </figure>
+
+        </div>
+      </section>
+
+      <!-- ABOUT tab -->
+      <section class="view" id="about">
+        <article class="card card--single">
+          <p class="card__eyebrow">about</p>
+          <h2>About me</h2>
+          <p>Write about yourself here: your interests, skills and goals.</p>
+        </article>
+      </section>
+
+      <!-- PROJECTS tab -->
+      <section class="view" id="projects">
+        <div class="projects">
+          <article class="card"><span class="num">01</span><h3>Project 1</h3><p>Short description.</p></article>
+          <article class="card"><span class="num">02</span><h3>Project 2</h3><p>Short description.</p></article>
+          <article class="card"><span class="num">03</span><h3>Project 3</h3><p>Short description.</p></article>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">© Sofia Yavon</footer>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
